@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: chat-app-backend-deployment
+  namespace: chat-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      name: backend
+      labels:
+        app: backend
+        namespace: chat-app
+    spec:
+      containers:
+      - name: chat-app-backend
+        image: shaheer705/chatapp-backend:latest
+        ports:
+        - containerPort: 5001
+        env:
+        - name: NODE_ENV
+          value: "production"
+        - name: PORT
+          value: "5001"
+        - name: MONGODB_URI
+          value: "mongodb://root:root@chatapp-mongodb-service:27017/chatapp?authSource=admin"
+        - name: JWT_SECRET
+          value: "root"
+        # If your MongoDB requires authentication, use this format:
+        # value: "mongodb://root:root@chatapp-mongodb-service:27017/chatapp?authSource=admin"
