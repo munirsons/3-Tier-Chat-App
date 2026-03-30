@@ -1,6 +1,3 @@
-[![Fork Button](https://img.shields.io/github/forks/iemafzalhassan/full-stack_chatApp?style=social)](https://github.com/iemafzalhassan/full-stack_chatApp/fork)
-
-
 # Real-Time Chat Application
 
 
@@ -79,7 +76,7 @@ NODE_ENV=production
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/iemafzalhassan/full-stack_chatApp.git
+git clone https://github.com/munirsons/3-Tier-Chat-App.git
 ```
 
 🏗️ Build and Run the Application
@@ -89,7 +86,7 @@ Follow these steps to build and run the application:
 1. Build & Run the Containers:
 
 ```bash
-cd full-stack_chatApp
+cd 3-Tier-Chat-App
 ```
 ```bash
 docker-compose up -d --build
@@ -107,11 +104,11 @@ http://localhost
 Follow these simple steps to get the project up and running on your local Host using docker.
 
 ```bash
-git clone https://github.com/munirsons/t-ti.git
+git clone https://github.com/munirsons/3-Tier-Chat-App.git
 ```
 
 ```bash
-cd full-stack_chatApp
+cd 3-Tier-Chat-App
 ```
 ## Create a Docker network:
 
@@ -190,14 +187,6 @@ We welcome contributions from DevOps & Developer of all skill levels! Here's how
 **Suggest features:** Have an idea for a new feature? Open an issue to discuss it with the community.
 **Submit pull requests:** If you have a fix or a feature you'd like to contribute, submit a pull request. Ensure your changes pass any linting or tests, if applicable.
 
-### 🌐 Join the Community
-
-We invite you to join our community of developers and contributors. Let's work together to build an amazing real-time chat application!
-
-* **Star this repository** to show your support
-* **Fork this repository** to contribute to the project
-* **Open an issue** to report bugs or suggest features
-* **Submit a pull request** to contribute code changes
 
 ## 🔮 Future Plans
 
