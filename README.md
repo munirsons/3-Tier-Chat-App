@@ -212,10 +212,10 @@ This project is evolving, and here are a few exciting things on the horizon:
 
 
 
-## 📜 License
+## 📜 LinkedIn
 
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+https://www.linkedin.com/in/muhammad-shaheer-muni
 
 
 
